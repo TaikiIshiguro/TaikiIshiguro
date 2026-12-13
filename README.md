@@ -1,16 +1,22 @@
-## Hi there 👋
+# About Me
 
-<!--
-**TaikiIshiguro/TaikiIshiguro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+某市の地方公務員
 
-Here are some ideas to get you started:
+# My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Web Apps
+- [NDLOCR-Lite 帳票OCR支援ツール](https://github.com/TaikiIshiguro/ndlocr-form-utility): NDLOCR-Liteを利用して様式から必要な項目だけを抽出しCSVとして一覧化するための補助ツール
+- [HTMLツール集](https://github.com/TaikiIshiguro/html-tools): ブラウザで動作するちょっとしたツール集
+
+## Desktop Apps
+
+- [TriMark](https://github.com/TaikiIshiguro/TriMark): 使いやすく軽量なMarkdownエディタ
+- [Shell-Lens](https://github.com/TaikiIshiguro/Shell-Lens): GUIとCLIの両方でSSH接続ができるツール
+
+## Games
+
+- [マインスイーパー](https://github.com/TaikiIshiguro/minesweeper)
+- [ソリティアコレクション](https://github.com/TaikiIshiguro/Solitaire)
+- [IT Command Typing Game](https://github.com/TaikiIshiguro/it_command_typing_game): 企業・自治体・教育機関の情報システム担当者向けに作成した、コマンド入力習熟用のタイピングゲーム
+- [Simple Typing Game
+](https://github.com/TaikiIshiguro/simple-typing-game): ブラウザで動作するシンプルなタイピングゲーム
