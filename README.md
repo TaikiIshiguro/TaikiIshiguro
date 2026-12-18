@@ -2,6 +2,8 @@
 
 某市の地方公務員
 
+自分用にClaude Codeで作ったものを公開しています。
+
 # My Projects
 
 ## Web Apps
