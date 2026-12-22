@@ -9,8 +9,9 @@
 ## Web Apps
 - [NDLOCR-Lite 帳票OCR支援ツール](https://github.com/TaikiIshiguro/ndlocr-form-utility): NDLOCR-Liteを利用して様式から必要な項目だけを抽出しCSVとして一覧化するための補助ツール
 - [HTMLツール集](https://github.com/TaikiIshiguro/html-tools): ブラウザで動作するちょっとしたツール集
+- [簡易GISビューワー](https://github.com/TaikiIshiguro/gis-viewer): GeoJSON ファイルの内容を地図上に表示する、シンプルなWeb地図アプリのサンプル
 - [日商簿記CBT模擬試験](https://github.com/TaikiIshiguro/book-keeping): 日商簿記検定 3級・2級のネット試験（CBT）を再現した模擬試験アプリ
-- [セキスぺCBT模擬試験](https://taikiishiguro.github.io/RISS/): 情報処理安全確保支援士試験のCBTを再現した模擬試験アプリ
+- [セキスぺCBT模擬試験](https://github.com/TaikiIshiguro/RISS): 情報処理安全確保支援士試験のCBTを再現した模擬試験アプリ
 
 ## Desktop Apps
 
@@ -24,5 +25,5 @@
 - [マインスイーパー](https://github.com/TaikiIshiguro/minesweeper)
 - [ソリティアコレクション](https://github.com/TaikiIshiguro/Solitaire)
 - [IT Command Typing Game](https://github.com/TaikiIshiguro/it_command_typing_game): 企業・自治体・教育機関の情報システム担当者向けに作成した、コマンド入力習熟用のタイピングゲーム
-- [議事録タイピング](https://taikiishiguro.github.io/gijiroku-typing/): 会議の音声を聞きながら、その場で全文議事録を作成するタイピングゲーム
+- [議事録タイピング](https://github.com/TaikiIshiguro/gijiroku-typing): 会議の音声を聞きながら、その場で全文議事録を作成するタイピングゲーム
 - [Simple Typing Game](https://github.com/TaikiIshiguro/simple-typing-game): ブラウザで動作するシンプルなタイピングゲーム
