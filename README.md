@@ -12,10 +12,12 @@
 - [簡易GISビューワー](https://github.com/TaikiIshiguro/gis-viewer): GeoJSON ファイルの内容を地図上に表示する、シンプルなWeb地図アプリのサンプル
 - [日商簿記CBT模擬試験](https://github.com/TaikiIshiguro/book-keeping): 日商簿記検定 3級・2級のネット試験（CBT）を再現した模擬試験アプリ
 - [セキスぺCBT模擬試験](https://github.com/TaikiIshiguro/RISS): 情報処理安全確保支援士試験のCBTを再現した模擬試験アプリ
+- [電験三種CBT模擬試験](https://github.com/TaikiIshiguro/denken): 第三種電気主任技術者試験のCBTを再現した模擬試験アプリ
 
 ## Desktop Apps
 
 - [TriMark](https://github.com/TaikiIshiguro/TriMark): 使いやすく軽量なMarkdownエディタ
+- [Lawcal](https://github.com/TaikiIshiguro/Lawcal): e-Gov法令検索をオフラインでも使用できるアプリ
 - [Shell-Lens](https://github.com/TaikiIshiguro/Shell-Lens): GUIとCLIの両方でSSH接続ができるツール
 - [頁工房](https://github.com/TaikiIshiguro/PageKobo): PDFのページ編集と、 ブックマークの編集ができるアプリ
 - [青空書架](https://github.com/TaikiIshiguro/Aozora-Shoka): 青空文庫の作品を検索・ダウンロードして読める読書アプリ
